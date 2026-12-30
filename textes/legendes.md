@@ -31,6 +31,19 @@ https://www.facebook.com/reel/2242862473319637/
 #maisonzniti #modefemme #casablanca
 ```
 
+## Vœux du Nouvel An 2027 (avec `visuels/nouvel-an-2027.png`)
+
+```
+✨ كل عام وانتوما بخير ✨
+شكرا بزاف على الثقة ديالكم فـ Maison Zniti 🤍
+نتمناو ليكم عام كلو صحة، فرحة وأناقة 🌿
+
+Bonne année 2027 🎉
+
+📲 واتساب: 0730673184
+#maisonzniti #bonneannee #modefemme #casablanca
+```
+
 ## Comment commander (à publier avec l'image, puis à épingler)
 
 ```
