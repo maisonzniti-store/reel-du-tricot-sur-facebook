@@ -1,5 +1,7 @@
 # Légendes
 
+> Dans un texte arabe, écrire le numéro sans espaces (0730673184). Avec des espaces, il s'affiche à l'envers.
+
 ## Manteau (publiée sur Facebook)
 
 https://www.facebook.com/reel/1564482805748629/
@@ -11,7 +13,7 @@ https://www.facebook.com/reel/1564482805748629/
 🎨 الألوان: الأسود، البيج، الأخضر
 🚚 التوصيل: كازا والمحمدية 20 درهم، باقي المدن 30 درهم
 💵 الدفع عند الإستلام
-📲 واتساب: 07 30 67 31 84
+📲 واتساب: 0730673184
 #maisonzniti #modefemme #casablanca
 ```
 
@@ -23,7 +25,7 @@ Publiée sur Facebook, sans le prix : https://www.facebook.com/reel/224286247331
 تريكو اوفر سايز 🖤🖤
 🚚 التوصيل لجميع المدن 🇲🇦
 💵 الدفع عند الإستلام
-📲 واتساب: 07 30 67 31 84
+📲 واتساب: 0730673184
 #maisonzniti #modefemme #casablanca
 ```
 
@@ -35,7 +37,7 @@ Version avec le prix, pas encore publiée :
 📏 القياس: ستاندار
 🚚 التوصيل: كازا والمحمدية 20 درهم، باقي المدن 30 درهم
 💵 الدفع عند الإستلام
-📲 واتساب: 07 30 67 31 84
+📲 واتساب: 0730673184
 #maisonzniti #modefemme #casablanca
 ```
 
@@ -57,7 +59,7 @@ Version avec le prix, pas encore publiée :
 📏 القياسات: ...
 🚚 التوصيل: كازا والمحمدية 20 درهم، باقي المدن 30 درهم
 💵 الدفع عند الإستلام
-📲 واتساب: 07 30 67 31 84
+📲 واتساب: 0730673184
 ```
 
 ## Article vendu (à ajouter au début de la légende)
