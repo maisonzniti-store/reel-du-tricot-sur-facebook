@@ -17,19 +17,9 @@ https://www.facebook.com/reel/1564482805748629/
 #maisonzniti #modefemme #casablanca
 ```
 
-## Tricot oversize
+## Tricot oversize (publiée sur Facebook)
 
-Publiée sur Facebook, sans le prix : https://www.facebook.com/reel/2242862473319637/
-
-```
-تريكو اوفر سايز 🖤🖤
-🚚 التوصيل لجميع المدن 🇲🇦
-💵 الدفع عند الإستلام
-📲 واتساب: 0730673184
-#maisonzniti #modefemme #casablanca
-```
-
-Version avec le prix, pas encore publiée :
+https://www.facebook.com/reel/2242862473319637/
 
 ```
 تريكو اوفر سايز 🖤🖤
