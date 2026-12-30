@@ -1,0 +1,14 @@
+{
+  "name": "maison-zniti-visuels",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Génère la couverture Facebook et l'image « Comment commander »",
+  "scripts": {
+    "generer": "node generer.js"
+  },
+  "dependencies": {
+    "@fontsource/cairo": "^6.0.0",
+    "@fontsource/cormorant-garamond": "^6.0.2",
+    "@fontsource/montserrat": "^6.0.2"
+  }
+}
