@@ -1,4 +1,4 @@
-// Crée nouvel-an-2027.png (1080 × 1350)
+// Crée nouvel-an-2027.png (Facebook et Instagram) et nouvel-an-2027-tiktok.png (1080 × 1350)
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const f=p=>'data:font/woff2;base64,'+fs.readFileSync(path.join(__dirname,'node_modules/@fontsource',p)).toString('base64');
 const fonts=`
@@ -17,7 +17,7 @@ const wreath=(rx,ry)=>{let o=`<ellipse rx="${rx}" ry="${ry}" fill="none" stroke=
 // Confettis dorés, positions fixes
 let seed=27;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;let dots='';
 for(let i=0;i<120;i++){const x=rnd()*1080,y=Math.pow(rnd(),1.7)*1350,r=1.2+rnd()*3.4;const mid=x>110&&x<970&&y>150&&y<1290;if(mid)continue;dots+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="#e3c78c" opacity="${(.3+rnd()*.6).toFixed(2)}"/>`}
-const html=`<!doctype html><meta charset=utf-8><style>${fonts}*{margin:0;box-sizing:border-box}
+const page=compte=>`<!doctype html><meta charset=utf-8><style>${fonts}*{margin:0;box-sizing:border-box}
 body{width:1080px;height:1350px;overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 44%,#22306180,transparent 60%),radial-gradient(ellipse at 50% 42%,#1d2a55,#111a3a 62%,#0b1129);color:#f4ecdc;text-align:center}
 svg{position:absolute;left:0;top:0}.x{position:absolute;left:0;right:0}
 .w{top:92px;font:600 46px Corm;letter-spacing:.2em;padding-left:.2em;color:#e3c78c}
@@ -31,5 +31,8 @@ svg{position:absolute;left:0;top:0}.x{position:absolute;left:0;right:0}
 <div class="x w">MAISON ZNITI</div><div class="x b">Bonne année</div>
 <div class="x a">كل عام وانتوما بخير</div>
 <div class="x m">شكرا بزاف على الثقة ديالكم<br>نتمناو ليكم عام كلو صحة، فرحة وأناقة</div>
-<div class="x f">@maisonzniti</div>`;
-(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});await p.setContent(html);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);await p.screenshot({path:path.join(__dirname,'nouvel-an-2027.png')});await b.close()})();
+<div class="x f">${compte}</div>`;
+const images=[['@maisonzniti','nouvel-an-2027.png'],['@maison.zniti','nouvel-an-2027-tiktok.png']];
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});
+for(const [compte,fichier] of images){await p.setContent(page(compte));await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);await p.screenshot({path:path.join(__dirname,fichier)})}
+await b.close()})();
