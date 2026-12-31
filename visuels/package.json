@@ -4,7 +4,8 @@
   "private": true,
   "description": "Génère la couverture Facebook et l'image « Comment commander »",
   "scripts": {
-    "generer": "node generer.js"
+    "generer": "node generer.js",
+    "youtube": "node youtube.js"
   },
   "dependencies": {
     "@fontsource/cairo": "^6.0.0",
